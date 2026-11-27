@@ -1,3 +1,5 @@
+import 'dart:developer' as developer;
+
 import 'package:flutter/material.dart';
 
 import 'data/questions.dart';
@@ -26,8 +28,10 @@ class _QuizState extends State<Quiz> {
   }
 
   void chooseAnswer(String answer) {
+    developer.log('Selected answer: $answer');
     setState(() {
       selectedAnswers.add(answer);
+      developer.log('Selected answers: ${selectedAnswers.length} /${questions.length}');
       if (selectedAnswers.length == questions.length) {
         activeScreen = 'results-screen';
       }

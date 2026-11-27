@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import 'dart:developer' as developer;
 import 'answer_button.dart';
 import 'data/questions.dart';
 
@@ -17,7 +17,7 @@ class QuestionsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final currentQuestion = questions[questionIndex];
     final shuffledAnswers = currentQuestion.getShuffledAnswers();
-
+    developer.log('Current Question: ${currentQuestion.text}');
     return SizedBox(
       width: double.infinity,
       child: Container(
@@ -34,12 +34,12 @@ class QuestionsScreen extends StatelessWidget {
                 fontSize: 14,
               ),
             ),
-            const SizedBox(height: 16),
+            const SizedBox(height: 50),
             Text(
               currentQuestion.text,
               textAlign: TextAlign.center,
               style: const TextStyle(
-                color: Color.fromARGB(255, 223, 198, 252),
+                color: Color.fromARGB(255, 3, 230, 79),
                 fontSize: 22,
                 fontWeight: FontWeight.w600,
               ),

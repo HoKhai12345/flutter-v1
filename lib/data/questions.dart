@@ -2,93 +2,103 @@ import '../models/quiz_question.dart';
 
 const questions = [
   QuizQuestion(
-    "What's the purpose of a StatefulWidget?",
+    'Tên thật của thám tử nhí Conan Edogawa là gì?',
     [
-      'Update UI as data changes',
-      'Render UI that does not depend on data',
-      'Ignore data changes',
-      'Update data as UI changes',
+      'Shinichi Kudo',
+      'Heiji Hattori',
+      'Kaito Kuroba',
+      'Saguru Hakuba',
     ],
+    10
   ),
   QuizQuestion(
-    'What are the main building blocks of Flutter UIs?',
+    'Loại thuốc độc mà Tổ chức Áo Đen đã ép Shinichi uống có tên là gì?',
     [
-      'Widgets',
-      'Components',
-      'Blocks',
-      'Functions',
+      'APTX 4869',
+      'ATPX 4869',
+      'APTX 4689',
+      'Silver Bullet',
     ],
+    10
   ),
   QuizQuestion(
-    'How are Flutter UIs built?',
+    'Biệt danh của thám tử Kogoro Mori là gì?',
     [
-      'By combining widgets in code',
-      'By using a visual drag-and-drop editor',
-      'By defining screens in XML files',
-      'By writing HTML and CSS',
+      'Mori ngủ gật',
+      'Thám tử bóng đêm',
+      'Cơn gió miền Tây',
+      'Vua phá án',
     ],
+    10
   ),
   QuizQuestion(
-    'Where does data that can change live in a StatefulWidget?',
+    'Ai là người phát minh ra các thiết bị hỗ trợ phá án cho Conan?',
     [
-      'In the State class',
-      'In a global variable outside the widget',
-      'Only inside the build method',
-      'In the widget constructor',
+      'Tiến sĩ Hiroshi Agasa',
+      'Yusaku Kudo',
+      'Shiho Miyano',
+      'Jirokichi Suzuki',
     ],
+    10
   ),
   QuizQuestion(
-    'Which method tells Flutter to rebuild after data changes?',
+    'Tên thật của cô bé Ai Haibara là gì?',
     [
-      'setState',
-      'rebuildNow',
-      'notifyListeners',
-      'markDirty',
+      'Shiho Miyano',
+      'Akemi Miyano',
+      'Elena Miyano',
+      'Masumi Sera',
     ],
+    10
   ),
   QuizQuestion(
-    'What does the build method return?',
+    'Kaito Kid rất sợ thứ gì?',
     [
-      'A widget tree for the current data',
-      'The previous screen',
-      'A list of colors',
-      'A JSON response',
+      'Cá',
+      'Bóng tối',
+      'Độ cao',
+      'Chó',
     ],
+    10
   ),
   QuizQuestion(
-    'How do you pass data into a StatelessWidget?',
+    'Heiji Hattori là thám tử trung học nổi tiếng ở vùng nào của Nhật Bản?',
     [
-      'Through constructor arguments',
-      'By calling setState',
-      'By editing the widget after it is created',
-      'Through a hidden global map',
+      'Osaka (Miền Tây)',
+      'Tokyo (Miền Đông)',
+      'Kyoto',
+      'Hokkaido',
     ],
+    10
   ),
   QuizQuestion(
-    'What happens when you change a variable and call setState?',
+    'Biệt danh của đặc vụ FBI Shuichi Akai trong Tổ chức Áo Đen là gì?',
     [
-      'Flutter runs build again with the new value',
-      'The app closes',
-      'Only the console log updates',
-      'The variable is reset to its first value',
+      'Rye',
+      'Bourbon',
+      'Scotch',
+      'Gin',
     ],
+    10
   ),
   QuizQuestion(
-    'Which widget does not keep changing data inside itself?',
+    'Ran Mori đạt đai đen môn võ thuật nào?',
     [
-      'StatelessWidget',
-      'StatefulWidget',
-      'State',
-      'MaterialApp',
+      'Karate',
+      'Judo',
+      'Taekwondo',
+      'Aikido',
     ],
+    10
   ),
   QuizQuestion(
-    'What is a widget in Flutter?',
+    'Tên tiếng Anh của Đội thám tử nhí lớp 1B là gì?',
     [
-      'An immutable description of part of the UI',
-      'A database table',
-      'A CSS class',
-      'A network request',
+      'Detective Boys',
+      'Junior Detectives',
+      'Little Holmes',
+      'Tokyo Kids',
     ],
+    10
   ),
 ];

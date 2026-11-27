@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-
 import 'data/questions.dart';
+import 'dart:developer' as developer;
 
 class ResultsScreen extends StatelessWidget {
   const ResultsScreen({
@@ -14,6 +14,8 @@ class ResultsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    developer.log('Chosen answers: $chosenAnswers');
+    developer.log('===== Correct answers =====: $questions');
     var correctCount = 0;
     for (var i = 0; i < chosenAnswers.length; i++) {
       if (chosenAnswers[i] == questions[i].answers[0]) {
@@ -34,6 +36,29 @@ class ResultsScreen extends StatelessWidget {
               fontWeight: FontWeight.bold,
             ),
           ),
+          RichText(
+  textAlign: TextAlign.center,
+  text: TextSpan(
+    style: const TextStyle(
+      fontSize: 30,
+      fontWeight: FontWeight.bold,
+    ),
+    children: [
+      TextSpan(
+        text: 'Point: ${questions.fold(0, (sum, question) => sum + question.point)}/',
+        style: const TextStyle(
+          color: Color.fromARGB(255, 5, 228, 135), // Màu xanh hiện tại của bạn
+        ),
+      ),
+      const TextSpan(
+        text: '100',
+        style: TextStyle(
+          color: Colors.red, // Đổi màu đỏ cho số 100 ở đây
+        ),
+      ),
+    ],
+  ),
+),
           const SizedBox(height: 30),
           for (var i = 0; i < questions.length; i++)
             _ResultItem(
@@ -71,9 +96,25 @@ class _ResultItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isCorrect = userAnswer == correctAnswer;
+    developer.log('Result for question $correctAnswer - $userAnswer');
+return Container(
+      margin: const EdgeInsets.only(bottom: 16), // Khoảng cách giữa các cục câu hỏi (thay cho Padding cũ)
+      padding: const EdgeInsets.all(16), // Khoảng cách từ viền nền vào nội dung bên trong
+      decoration: BoxDecoration(
+        // Gợi ý 1: Màu nền mờ nhẹ cùng tông tím (trông rất hiện đại)
+        color: Colors.white.withOpacity(0.1), 
+        
+        // Gợi ý 2: Hoặc đổi màu nền theo kết quả Đúng / Sai
+        // color: isCorrect 
+        //     ? const Color.fromARGB(40, 150, 198, 241) 
+        //     : const Color.fromARGB(40, 249, 133, 241),
 
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+        borderRadius: BorderRadius.circular(12), // Bo tròn 4 góc
+        border: Border.all(
+          color: Colors.white.withOpacity(0.2), // Viền mỏng nhẹ (tùy chọn, không thích có thể xóa dòng này)
+          width: 1,
+        ),
+      ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
