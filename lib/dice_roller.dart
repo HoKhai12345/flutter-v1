@@ -15,7 +15,7 @@ class _DiceRollerState extends State<DiceRoller> {
   // Biến này nằm trong State. Đổi nó bên trong setState thì Flutter vẽ lại widget.
   var currentDice = 1;
   var rollCount = 0;
-  void rollDice() {
+  void rollDice() { 
     setState(() {
       rollCount++;
       // nextInt(3) ra 0, 1 hoặc 2. Cộng 1 để khớp file icon-xe-1/2/3.png.

@@ -1,4 +1,5 @@
 import 'package:first_app/answer_button.dart';
+import 'package:first_app/data/questions.dart';
 import 'package:first_app/quiz.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -14,10 +15,7 @@ void main() {
     await tester.tap(find.text('Start Quiz'));
     await tester.pump();
 
-    expect(
-      find.text("What's the purpose of a StatefulWidget?"),
-      findsOneWidget,
-    );
+    expect(find.text(questions.first.text), findsOneWidget);
     expect(find.text('Question 1 of 10'), findsOneWidget);
 
     for (var i = 0; i < 10; i++) {

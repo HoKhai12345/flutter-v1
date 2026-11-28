@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import 'quiz.dart';
+import 'logistics/logistics_app.dart';
 
 void main() {
-  runApp(const Quiz());
+  runApp(const LogisticsApp());
 }
